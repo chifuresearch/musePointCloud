@@ -1,6 +1,6 @@
 # 點雲切割交付報告（REPORT.md）
 
-- 產生時間：2026-12-12 01:06:20
+- 產生時間：2026-12-12 01:16:26
 - 工具：pyPCB tiler 1.0.0
 - 專案：Department_Building_BIM_Twin　版本：1.0.0
 - 驗證結果：**全部通過**
@@ -9,11 +9,11 @@
 
 - 原始檔：`cloud_0.e57`
 - 原始點數：650,594,831（移除 NaN/Inf 0）
-- 落入本次樓層範圍：19,492,181 點
-- 預先降採樣保留比例：3%
+- 落入本次樓層範圍：6,495,522 點
+- 預先降採樣保留比例：1%
 - globalOffset：[301245.5, 2784120.2, 42.1]（輸入座標：local）
 - 裁切 BBox：無
-- chunk：6 m × 6 m，XY 範圍模式：tight
+- chunk：4 m × 4 m，XY 範圍模式：tight
 - 點格式：16B xyzrgbc；RGB 來源：原始掃描色彩（voxel 內平均）
 - 本次重切的 zone：LEVEL0, LEVEL1, LEVEL2, LEVEL3, LEVEL4, LEVEL5
 - 降採樣：voxel 質心 + RGB 平均，確定性（同輸入同輸出）；class 一律 0（未分類）
@@ -33,15 +33,15 @@
 
 | zone | 名稱 | 樓層 | chunk | B/點 | LoD0 點 | LoD1 點 | LoD2 點 | LoD3 點 | MB |
 |---|---|---|---|---|---|---|---|---|---|
-| LEVEL0 | level0 | 0 | 195 | 16 | 47,918 | 339,714 | 1,758,085 | 3,461,934 | 85.57 |
-| LEVEL1 | level1 | 1 | 278 | 16 | 81,429 | 501,546 | 2,349,785 | 4,673,855 | 116.07 |
-| LEVEL2 | level2 | 2 | 265 | 16 | 73,751 | 445,059 | 1,792,628 | 3,561,563 | 89.61 |
-| LEVEL3 | level3 | 3 | 239 | 16 | 76,743 | 437,630 | 1,870,597 | 3,975,949 | 97.06 |
-| LEVEL4 | level4 | 4 | 221 | 16 | 80,572 | 534,093 | 2,618,299 | 5,461,883 | 132.67 |
-| LEVEL5 | level5 | 5 | 156 | 16 | 8,268 | 30,647 | 76,185 | 108,588 | 3.41 |
+| LEVEL0 | level0 | 0 | 297 | 16 | 42,558 | 248,124 | 861,227 | 1,212,549 | 36.08 |
+| LEVEL1 | level1 | 1 | 459 | 16 | 67,143 | 346,610 | 1,144,370 | 1,647,553 | 48.91 |
+| LEVEL2 | level2 | 2 | 407 | 16 | 59,619 | 283,530 | 865,223 | 1,260,379 | 37.67 |
+| LEVEL3 | level3 | 3 | 367 | 16 | 60,866 | 282,609 | 937,992 | 1,415,418 | 41.15 |
+| LEVEL4 | level4 | 4 | 326 | 16 | 71,005 | 383,565 | 1,317,816 | 1,935,120 | 56.57 |
+| LEVEL5 | level5 | 5 | 187 | 16 | 5,430 | 16,249 | 31,170 | 37,291 | 1.38 |
 
-- 全部 zone 合計：524.39 MB，5416 個 .bin
-- 最大單檔：8.69 MB（`chunks/L3_21_18_lod3.bin`）
+- 全部 zone 合計：221.76 MB，8172 個 .bin
+- 最大單檔：2.43 MB（`chunks/L3_33_27_lod3.bin`）
 
 ## 驗證清單（規格第 8 節）
 
@@ -54,16 +54,16 @@
 
 ### 提醒
 
-- 最大單檔 8.69 MB（chunks/L3_21_18_lod3.bin）超過建議的 2 MB，可把 LoD3 voxel 調到 0.012–0.015 m
+- 最大單檔 2.43 MB（chunks/L3_33_27_lod3.bin）超過建議的 2 MB，可把 LoD3 voxel 調到 0.012–0.015 m
 
 ## 抽樣 hash（sha256）
 
-- `manifest.json`：`11f6b01ff71f8dbe63e081c287611695a512e87011139cc7582e708f97ad1595`
-- `chunks/L0_18_8_lod3.bin`：`4db4bd0100ee3abed8d007e665faa37c89abcc4ad5e347c848375fe07685495e`
-- `chunks/L1_23_10_lod3.bin`：`d14225c2cd7c0cc914c07068b3831d4ddfabf6f6354bf94aa5937f5c9c486368`
-- `chunks/L2_23_14_lod3.bin`：`9654cb42a53825e839652790d91e42fb9befd2174b91bdb15b8f127f0f900670`
-- `chunks/L3_21_18_lod3.bin`：`25839bc6a1a6b62b849247458cee671557101b846c83091b2a1a3b4bf8cae470`
-- `chunks/L4_20_21_lod3.bin`：`c3208a54f82879c3059b445bbb814b6604c32d1f69be30b8b01c81e78feace04`
-- `chunks/L5_26_19_lod3.bin`：`7aacbcb18f106404d912340106d9fd5cc0566c99e9ca3df6e70afde628f63603`
+- `manifest.json`：`c237115cc26a0d8c0d6d5bba4be1eed9bd991c6858c334112b4e2c5f8a3c4a89`
+- `chunks/L0_27_12_lod3.bin`：`2ca9ef892a37947c8e8840542d7f423d6b2e79378cf94fe163b9fad7d6a1250d`
+- `chunks/L1_35_15_lod3.bin`：`f700b3bfc3d40265f469096a84e71494f9e12ced890b1ab0c30b16ad82a13fe0`
+- `chunks/L2_35_22_lod3.bin`：`7328f469e8f4e19d2e02cd54c535e9c354a4007f4108bf77bab3fec1b8afcd54`
+- `chunks/L3_33_27_lod3.bin`：`5917c3c90dfdf0179bb828b34b819f50efe3f9ec3c174734d0dcc030192decb8`
+- `chunks/L4_30_29_lod3.bin`：`0e08d7ae172dbd0597834ee5700772a2188aac1ae41bb5d1682818a501aab153`
+- `chunks/L5_32_27_lod3.bin`：`8cbb997039229e1db8801c3c6dbff652a62c4684f396de6a9001e6b540d89c6e`
 
 > 只 push 到 GitHub 前端不會自動更新，交付後需通知前端重新打包。
