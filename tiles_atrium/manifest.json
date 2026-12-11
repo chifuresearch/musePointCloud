@@ -1,0 +1,1394 @@
+{
+  "project": "Department_Building_BIM_Twin",
+  "version": "1.0.0",
+  "globalOffset": [
+    301245.5,
+    2784120.2,
+    42.1
+  ],
+  "totalPoints": 185000000,
+  "lodConfig": {
+    "0": {
+      "voxelSize": 0.3,
+      "maxDistance": 120.0
+    },
+    "1": {
+      "voxelSize": 0.1,
+      "maxDistance": 35.0
+    },
+    "2": {
+      "voxelSize": 0.03,
+      "maxDistance": 12.0
+    },
+    "3": {
+      "voxelSize": 0.008,
+      "maxDistance": 4.0
+    }
+  },
+  "zones": [
+    {
+      "zoneId": "DEPT_ATRIUM",
+      "name": "系中庭",
+      "floor": 1,
+      "bimDocRef": "docs/DEPT_ATRIUM_spec.pdf",
+      "bbox": {
+        "min": [
+          -9.0,
+          -10.0,
+          -4.681104
+        ],
+        "max": [
+          23.0,
+          7.0,
+          1.681104
+        ]
+      },
+      "chunks": [
+        {
+          "chunkId": "ATRIUM_0_0",
+          "center": [
+            -7.0,
+            -8.0,
+            -1.5
+          ],
+          "bbox": {
+            "min": [
+              -9.0,
+              -10.0,
+              -4.681104
+            ],
+            "max": [
+              -5.0,
+              -6.0,
+              1.681104
+            ]
+          },
+          "lods": {
+            "0": {
+              "url": "chunks/ATRIUM_0_0_lod0.bin",
+              "points": 1252,
+              "bytes": 15024
+            },
+            "1": {
+              "url": "chunks/ATRIUM_0_0_lod1.bin",
+              "points": 9096,
+              "bytes": 109152
+            },
+            "2": {
+              "url": "chunks/ATRIUM_0_0_lod2.bin",
+              "points": 30715,
+              "bytes": 368580
+            },
+            "3": {
+              "url": "chunks/ATRIUM_0_0_lod3.bin",
+              "points": 42688,
+              "bytes": 512256
+            }
+          }
+        },
+        {
+          "chunkId": "ATRIUM_0_1",
+          "center": [
+            -7.0,
+            -4.0,
+            -1.5
+          ],
+          "bbox": {
+            "min": [
+              -9.0,
+              -6.0,
+              -4.681104
+            ],
+            "max": [
+              -5.0,
+              -2.0,
+              1.681104
+            ]
+          },
+          "lods": {
+            "0": {
+              "url": "chunks/ATRIUM_0_1_lod0.bin",
+              "points": 1343,
+              "bytes": 16116
+            },
+            "1": {
+              "url": "chunks/ATRIUM_0_1_lod1.bin",
+              "points": 8672,
+              "bytes": 104064
+            },
+            "2": {
+              "url": "chunks/ATRIUM_0_1_lod2.bin",
+              "points": 35048,
+              "bytes": 420576
+            },
+            "3": {
+              "url": "chunks/ATRIUM_0_1_lod3.bin",
+              "points": 62585,
+              "bytes": 751020
+            }
+          }
+        },
+        {
+          "chunkId": "ATRIUM_0_2",
+          "center": [
+            -7.0,
+            0.0,
+            -1.5
+          ],
+          "bbox": {
+            "min": [
+              -9.0,
+              -2.0,
+              -4.681104
+            ],
+            "max": [
+              -5.0,
+              2.0,
+              1.681104
+            ]
+          },
+          "lods": {
+            "0": {
+              "url": "chunks/ATRIUM_0_2_lod0.bin",
+              "points": 1660,
+              "bytes": 19920
+            },
+            "1": {
+              "url": "chunks/ATRIUM_0_2_lod1.bin",
+              "points": 11377,
+              "bytes": 136524
+            },
+            "2": {
+              "url": "chunks/ATRIUM_0_2_lod2.bin",
+              "points": 47950,
+              "bytes": 575400
+            },
+            "3": {
+              "url": "chunks/ATRIUM_0_2_lod3.bin",
+              "points": 76479,
+              "bytes": 917748
+            }
+          }
+        },
+        {
+          "chunkId": "ATRIUM_0_3",
+          "center": [
+            -7.0,
+            4.0,
+            -1.5
+          ],
+          "bbox": {
+            "min": [
+              -9.0,
+              2.0,
+              -4.681104
+            ],
+            "max": [
+              -5.0,
+              6.0,
+              1.681104
+            ]
+          },
+          "lods": {
+            "0": {
+              "url": "chunks/ATRIUM_0_3_lod0.bin",
+              "points": 701,
+              "bytes": 8412
+            },
+            "1": {
+              "url": "chunks/ATRIUM_0_3_lod1.bin",
+              "points": 3454,
+              "bytes": 41448
+            },
+            "2": {
+              "url": "chunks/ATRIUM_0_3_lod2.bin",
+              "points": 15448,
+              "bytes": 185376
+            },
+            "3": {
+              "url": "chunks/ATRIUM_0_3_lod3.bin",
+              "points": 32383,
+              "bytes": 388596
+            }
+          }
+        },
+        {
+          "chunkId": "ATRIUM_1_0",
+          "center": [
+            -3.0,
+            -8.0,
+            -1.5
+          ],
+          "bbox": {
+            "min": [
+              -5.0,
+              -10.0,
+              -4.681104
+            ],
+            "max": [
+              -1.0,
+              -6.0,
+              1.681104
+            ]
+          },
+          "lods": {
+            "0": {
+              "url": "chunks/ATRIUM_1_0_lod0.bin",
+              "points": 1651,
+              "bytes": 19812
+            },
+            "1": {
+              "url": "chunks/ATRIUM_1_0_lod1.bin",
+              "points": 12448,
+              "bytes": 149376
+            },
+            "2": {
+              "url": "chunks/ATRIUM_1_0_lod2.bin",
+              "points": 49835,
+              "bytes": 598020
+            },
+            "3": {
+              "url": "chunks/ATRIUM_1_0_lod3.bin",
+              "points": 68555,
+              "bytes": 822660
+            }
+          }
+        },
+        {
+          "chunkId": "ATRIUM_1_1",
+          "center": [
+            -3.0,
+            -4.0,
+            -1.5
+          ],
+          "bbox": {
+            "min": [
+              -5.0,
+              -6.0,
+              -4.681104
+            ],
+            "max": [
+              -1.0,
+              -2.0,
+              1.681104
+            ]
+          },
+          "lods": {
+            "0": {
+              "url": "chunks/ATRIUM_1_1_lod0.bin",
+              "points": 1265,
+              "bytes": 15180
+            },
+            "1": {
+              "url": "chunks/ATRIUM_1_1_lod1.bin",
+              "points": 9130,
+              "bytes": 109560
+            },
+            "2": {
+              "url": "chunks/ATRIUM_1_1_lod2.bin",
+              "points": 40287,
+              "bytes": 483444
+            },
+            "3": {
+              "url": "chunks/ATRIUM_1_1_lod3.bin",
+              "points": 62517,
+              "bytes": 750204
+            }
+          }
+        },
+        {
+          "chunkId": "ATRIUM_1_2",
+          "center": [
+            -3.0,
+            0.0,
+            -1.5
+          ],
+          "bbox": {
+            "min": [
+              -5.0,
+              -2.0,
+              -4.681104
+            ],
+            "max": [
+              -1.0,
+              2.0,
+              1.681104
+            ]
+          },
+          "lods": {
+            "0": {
+              "url": "chunks/ATRIUM_1_2_lod0.bin",
+              "points": 1461,
+              "bytes": 17532
+            },
+            "1": {
+              "url": "chunks/ATRIUM_1_2_lod1.bin",
+              "points": 9864,
+              "bytes": 118368
+            },
+            "2": {
+              "url": "chunks/ATRIUM_1_2_lod2.bin",
+              "points": 54229,
+              "bytes": 650748
+            },
+            "3": {
+              "url": "chunks/ATRIUM_1_2_lod3.bin",
+              "points": 105092,
+              "bytes": 1261104
+            }
+          }
+        },
+        {
+          "chunkId": "ATRIUM_1_3",
+          "center": [
+            -3.0,
+            4.0,
+            -1.5
+          ],
+          "bbox": {
+            "min": [
+              -5.0,
+              2.0,
+              -4.681104
+            ],
+            "max": [
+              -1.0,
+              6.0,
+              1.681104
+            ]
+          },
+          "lods": {
+            "0": {
+              "url": "chunks/ATRIUM_1_3_lod0.bin",
+              "points": 581,
+              "bytes": 6972
+            },
+            "1": {
+              "url": "chunks/ATRIUM_1_3_lod1.bin",
+              "points": 3265,
+              "bytes": 39180
+            },
+            "2": {
+              "url": "chunks/ATRIUM_1_3_lod2.bin",
+              "points": 17908,
+              "bytes": 214896
+            },
+            "3": {
+              "url": "chunks/ATRIUM_1_3_lod3.bin",
+              "points": 28301,
+              "bytes": 339612
+            }
+          }
+        },
+        {
+          "chunkId": "ATRIUM_2_0",
+          "center": [
+            1.0,
+            -8.0,
+            -1.5
+          ],
+          "bbox": {
+            "min": [
+              -1.0,
+              -10.0,
+              -4.681104
+            ],
+            "max": [
+              3.0,
+              -6.0,
+              1.681104
+            ]
+          },
+          "lods": {
+            "0": {
+              "url": "chunks/ATRIUM_2_0_lod0.bin",
+              "points": 1595,
+              "bytes": 19140
+            },
+            "1": {
+              "url": "chunks/ATRIUM_2_0_lod1.bin",
+              "points": 12294,
+              "bytes": 147528
+            },
+            "2": {
+              "url": "chunks/ATRIUM_2_0_lod2.bin",
+              "points": 54666,
+              "bytes": 655992
+            },
+            "3": {
+              "url": "chunks/ATRIUM_2_0_lod3.bin",
+              "points": 81890,
+              "bytes": 982680
+            }
+          }
+        },
+        {
+          "chunkId": "ATRIUM_2_1",
+          "center": [
+            1.0,
+            -4.0,
+            -1.5
+          ],
+          "bbox": {
+            "min": [
+              -1.0,
+              -6.0,
+              -4.681104
+            ],
+            "max": [
+              3.0,
+              -2.0,
+              1.681104
+            ]
+          },
+          "lods": {
+            "0": {
+              "url": "chunks/ATRIUM_2_1_lod0.bin",
+              "points": 1377,
+              "bytes": 16524
+            },
+            "1": {
+              "url": "chunks/ATRIUM_2_1_lod1.bin",
+              "points": 9923,
+              "bytes": 119076
+            },
+            "2": {
+              "url": "chunks/ATRIUM_2_1_lod2.bin",
+              "points": 48150,
+              "bytes": 577800
+            },
+            "3": {
+              "url": "chunks/ATRIUM_2_1_lod3.bin",
+              "points": 87257,
+              "bytes": 1047084
+            }
+          }
+        },
+        {
+          "chunkId": "ATRIUM_2_2",
+          "center": [
+            1.0,
+            0.0,
+            -1.5
+          ],
+          "bbox": {
+            "min": [
+              -1.0,
+              -2.0,
+              -4.681104
+            ],
+            "max": [
+              3.0,
+              2.0,
+              1.681104
+            ]
+          },
+          "lods": {
+            "0": {
+              "url": "chunks/ATRIUM_2_2_lod0.bin",
+              "points": 1060,
+              "bytes": 12720
+            },
+            "1": {
+              "url": "chunks/ATRIUM_2_2_lod1.bin",
+              "points": 7335,
+              "bytes": 88020
+            },
+            "2": {
+              "url": "chunks/ATRIUM_2_2_lod2.bin",
+              "points": 44955,
+              "bytes": 539460
+            },
+            "3": {
+              "url": "chunks/ATRIUM_2_2_lod3.bin",
+              "points": 100315,
+              "bytes": 1203780
+            }
+          }
+        },
+        {
+          "chunkId": "ATRIUM_2_3",
+          "center": [
+            1.0,
+            4.0,
+            -1.5
+          ],
+          "bbox": {
+            "min": [
+              -1.0,
+              2.0,
+              -4.681104
+            ],
+            "max": [
+              3.0,
+              6.0,
+              1.681104
+            ]
+          },
+          "lods": {
+            "0": {
+              "url": "chunks/ATRIUM_2_3_lod0.bin",
+              "points": 476,
+              "bytes": 5712
+            },
+            "1": {
+              "url": "chunks/ATRIUM_2_3_lod1.bin",
+              "points": 2636,
+              "bytes": 31632
+            },
+            "2": {
+              "url": "chunks/ATRIUM_2_3_lod2.bin",
+              "points": 16719,
+              "bytes": 200628
+            },
+            "3": {
+              "url": "chunks/ATRIUM_2_3_lod3.bin",
+              "points": 35913,
+              "bytes": 430956
+            }
+          }
+        },
+        {
+          "chunkId": "ATRIUM_3_0",
+          "center": [
+            5.0,
+            -8.0,
+            -1.5
+          ],
+          "bbox": {
+            "min": [
+              3.0,
+              -10.0,
+              -4.681104
+            ],
+            "max": [
+              7.0,
+              -6.0,
+              1.681104
+            ]
+          },
+          "lods": {
+            "0": {
+              "url": "chunks/ATRIUM_3_0_lod0.bin",
+              "points": 1217,
+              "bytes": 14604
+            },
+            "1": {
+              "url": "chunks/ATRIUM_3_0_lod1.bin",
+              "points": 11398,
+              "bytes": 136776
+            },
+            "2": {
+              "url": "chunks/ATRIUM_3_0_lod2.bin",
+              "points": 65067,
+              "bytes": 780804
+            },
+            "3": {
+              "url": "chunks/ATRIUM_3_0_lod3.bin",
+              "points": 103099,
+              "bytes": 1237188
+            }
+          }
+        },
+        {
+          "chunkId": "ATRIUM_3_1",
+          "center": [
+            5.0,
+            -4.0,
+            -1.5
+          ],
+          "bbox": {
+            "min": [
+              3.0,
+              -6.0,
+              -4.681104
+            ],
+            "max": [
+              7.0,
+              -2.0,
+              1.681104
+            ]
+          },
+          "lods": {
+            "0": {
+              "url": "chunks/ATRIUM_3_1_lod0.bin",
+              "points": 1090,
+              "bytes": 13080
+            },
+            "1": {
+              "url": "chunks/ATRIUM_3_1_lod1.bin",
+              "points": 8664,
+              "bytes": 103968
+            },
+            "2": {
+              "url": "chunks/ATRIUM_3_1_lod2.bin",
+              "points": 51263,
+              "bytes": 615156
+            },
+            "3": {
+              "url": "chunks/ATRIUM_3_1_lod3.bin",
+              "points": 92830,
+              "bytes": 1113960
+            }
+          }
+        },
+        {
+          "chunkId": "ATRIUM_3_2",
+          "center": [
+            5.0,
+            0.0,
+            -1.5
+          ],
+          "bbox": {
+            "min": [
+              3.0,
+              -2.0,
+              -4.681104
+            ],
+            "max": [
+              7.0,
+              2.0,
+              1.681104
+            ]
+          },
+          "lods": {
+            "0": {
+              "url": "chunks/ATRIUM_3_2_lod0.bin",
+              "points": 776,
+              "bytes": 9312
+            },
+            "1": {
+              "url": "chunks/ATRIUM_3_2_lod1.bin",
+              "points": 4978,
+              "bytes": 59736
+            },
+            "2": {
+              "url": "chunks/ATRIUM_3_2_lod2.bin",
+              "points": 21277,
+              "bytes": 255324
+            },
+            "3": {
+              "url": "chunks/ATRIUM_3_2_lod3.bin",
+              "points": 36430,
+              "bytes": 437160
+            }
+          }
+        },
+        {
+          "chunkId": "ATRIUM_3_3",
+          "center": [
+            5.0,
+            4.0,
+            -1.5
+          ],
+          "bbox": {
+            "min": [
+              3.0,
+              2.0,
+              -4.681104
+            ],
+            "max": [
+              7.0,
+              6.0,
+              1.681104
+            ]
+          },
+          "lods": {
+            "0": {
+              "url": "chunks/ATRIUM_3_3_lod0.bin",
+              "points": 218,
+              "bytes": 2616
+            },
+            "1": {
+              "url": "chunks/ATRIUM_3_3_lod1.bin",
+              "points": 698,
+              "bytes": 8376
+            },
+            "2": {
+              "url": "chunks/ATRIUM_3_3_lod2.bin",
+              "points": 999,
+              "bytes": 11988
+            },
+            "3": {
+              "url": "chunks/ATRIUM_3_3_lod3.bin",
+              "points": 1032,
+              "bytes": 12384
+            }
+          }
+        },
+        {
+          "chunkId": "ATRIUM_4_0",
+          "center": [
+            9.0,
+            -8.0,
+            -1.5
+          ],
+          "bbox": {
+            "min": [
+              7.0,
+              -10.0,
+              -4.681104
+            ],
+            "max": [
+              11.0,
+              -6.0,
+              1.681104
+            ]
+          },
+          "lods": {
+            "0": {
+              "url": "chunks/ATRIUM_4_0_lod0.bin",
+              "points": 1770,
+              "bytes": 21240
+            },
+            "1": {
+              "url": "chunks/ATRIUM_4_0_lod1.bin",
+              "points": 16210,
+              "bytes": 194520
+            },
+            "2": {
+              "url": "chunks/ATRIUM_4_0_lod2.bin",
+              "points": 103201,
+              "bytes": 1238412
+            },
+            "3": {
+              "url": "chunks/ATRIUM_4_0_lod3.bin",
+              "points": 189396,
+              "bytes": 2272752
+            }
+          }
+        },
+        {
+          "chunkId": "ATRIUM_4_1",
+          "center": [
+            9.0,
+            -4.0,
+            -1.5
+          ],
+          "bbox": {
+            "min": [
+              7.0,
+              -6.0,
+              -4.681104
+            ],
+            "max": [
+              11.0,
+              -2.0,
+              1.681104
+            ]
+          },
+          "lods": {
+            "0": {
+              "url": "chunks/ATRIUM_4_1_lod0.bin",
+              "points": 1045,
+              "bytes": 12540
+            },
+            "1": {
+              "url": "chunks/ATRIUM_4_1_lod1.bin",
+              "points": 8083,
+              "bytes": 96996
+            },
+            "2": {
+              "url": "chunks/ATRIUM_4_1_lod2.bin",
+              "points": 51955,
+              "bytes": 623460
+            },
+            "3": {
+              "url": "chunks/ATRIUM_4_1_lod3.bin",
+              "points": 99585,
+              "bytes": 1195020
+            }
+          }
+        },
+        {
+          "chunkId": "ATRIUM_4_2",
+          "center": [
+            9.0,
+            0.0,
+            -1.5
+          ],
+          "bbox": {
+            "min": [
+              7.0,
+              -2.0,
+              -4.681104
+            ],
+            "max": [
+              11.0,
+              2.0,
+              1.681104
+            ]
+          },
+          "lods": {
+            "0": {
+              "url": "chunks/ATRIUM_4_2_lod0.bin",
+              "points": 899,
+              "bytes": 10788
+            },
+            "1": {
+              "url": "chunks/ATRIUM_4_2_lod1.bin",
+              "points": 6094,
+              "bytes": 73128
+            },
+            "2": {
+              "url": "chunks/ATRIUM_4_2_lod2.bin",
+              "points": 26998,
+              "bytes": 323976
+            },
+            "3": {
+              "url": "chunks/ATRIUM_4_2_lod3.bin",
+              "points": 38926,
+              "bytes": 467112
+            }
+          }
+        },
+        {
+          "chunkId": "ATRIUM_4_3",
+          "center": [
+            9.0,
+            4.0,
+            -1.5
+          ],
+          "bbox": {
+            "min": [
+              7.0,
+              2.0,
+              -4.681104
+            ],
+            "max": [
+              11.0,
+              6.0,
+              1.681104
+            ]
+          },
+          "lods": {
+            "0": {
+              "url": "chunks/ATRIUM_4_3_lod0.bin",
+              "points": 478,
+              "bytes": 5736
+            },
+            "1": {
+              "url": "chunks/ATRIUM_4_3_lod1.bin",
+              "points": 2759,
+              "bytes": 33108
+            },
+            "2": {
+              "url": "chunks/ATRIUM_4_3_lod2.bin",
+              "points": 7132,
+              "bytes": 85584
+            },
+            "3": {
+              "url": "chunks/ATRIUM_4_3_lod3.bin",
+              "points": 8125,
+              "bytes": 97500
+            }
+          }
+        },
+        {
+          "chunkId": "ATRIUM_5_0",
+          "center": [
+            13.0,
+            -8.0,
+            -1.5
+          ],
+          "bbox": {
+            "min": [
+              11.0,
+              -10.0,
+              -4.681104
+            ],
+            "max": [
+              15.0,
+              -6.0,
+              1.681104
+            ]
+          },
+          "lods": {
+            "0": {
+              "url": "chunks/ATRIUM_5_0_lod0.bin",
+              "points": 1818,
+              "bytes": 21816
+            },
+            "1": {
+              "url": "chunks/ATRIUM_5_0_lod1.bin",
+              "points": 15634,
+              "bytes": 187608
+            },
+            "2": {
+              "url": "chunks/ATRIUM_5_0_lod2.bin",
+              "points": 87119,
+              "bytes": 1045428
+            },
+            "3": {
+              "url": "chunks/ATRIUM_5_0_lod3.bin",
+              "points": 154203,
+              "bytes": 1850436
+            }
+          }
+        },
+        {
+          "chunkId": "ATRIUM_5_1",
+          "center": [
+            13.0,
+            -4.0,
+            -1.5
+          ],
+          "bbox": {
+            "min": [
+              11.0,
+              -6.0,
+              -4.681104
+            ],
+            "max": [
+              15.0,
+              -2.0,
+              1.681104
+            ]
+          },
+          "lods": {
+            "0": {
+              "url": "chunks/ATRIUM_5_1_lod0.bin",
+              "points": 1200,
+              "bytes": 14400
+            },
+            "1": {
+              "url": "chunks/ATRIUM_5_1_lod1.bin",
+              "points": 8455,
+              "bytes": 101460
+            },
+            "2": {
+              "url": "chunks/ATRIUM_5_1_lod2.bin",
+              "points": 39093,
+              "bytes": 469116
+            },
+            "3": {
+              "url": "chunks/ATRIUM_5_1_lod3.bin",
+              "points": 63984,
+              "bytes": 767808
+            }
+          }
+        },
+        {
+          "chunkId": "ATRIUM_5_2",
+          "center": [
+            13.0,
+            0.0,
+            -1.5
+          ],
+          "bbox": {
+            "min": [
+              11.0,
+              -2.0,
+              -4.681104
+            ],
+            "max": [
+              15.0,
+              2.0,
+              1.681104
+            ]
+          },
+          "lods": {
+            "0": {
+              "url": "chunks/ATRIUM_5_2_lod0.bin",
+              "points": 984,
+              "bytes": 11808
+            },
+            "1": {
+              "url": "chunks/ATRIUM_5_2_lod1.bin",
+              "points": 6342,
+              "bytes": 76104
+            },
+            "2": {
+              "url": "chunks/ATRIUM_5_2_lod2.bin",
+              "points": 26797,
+              "bytes": 321564
+            },
+            "3": {
+              "url": "chunks/ATRIUM_5_2_lod3.bin",
+              "points": 49973,
+              "bytes": 599676
+            }
+          }
+        },
+        {
+          "chunkId": "ATRIUM_5_3",
+          "center": [
+            13.0,
+            4.0,
+            -1.5
+          ],
+          "bbox": {
+            "min": [
+              11.0,
+              2.0,
+              -4.681104
+            ],
+            "max": [
+              15.0,
+              6.0,
+              1.681104
+            ]
+          },
+          "lods": {
+            "0": {
+              "url": "chunks/ATRIUM_5_3_lod0.bin",
+              "points": 750,
+              "bytes": 9000
+            },
+            "1": {
+              "url": "chunks/ATRIUM_5_3_lod1.bin",
+              "points": 4309,
+              "bytes": 51708
+            },
+            "2": {
+              "url": "chunks/ATRIUM_5_3_lod2.bin",
+              "points": 11210,
+              "bytes": 134520
+            },
+            "3": {
+              "url": "chunks/ATRIUM_5_3_lod3.bin",
+              "points": 13034,
+              "bytes": 156408
+            }
+          }
+        },
+        {
+          "chunkId": "ATRIUM_6_0",
+          "center": [
+            17.0,
+            -8.0,
+            -1.5
+          ],
+          "bbox": {
+            "min": [
+              15.0,
+              -10.0,
+              -4.681104
+            ],
+            "max": [
+              19.0,
+              -6.0,
+              1.681104
+            ]
+          },
+          "lods": {
+            "0": {
+              "url": "chunks/ATRIUM_6_0_lod0.bin",
+              "points": 1797,
+              "bytes": 21564
+            },
+            "1": {
+              "url": "chunks/ATRIUM_6_0_lod1.bin",
+              "points": 14469,
+              "bytes": 173628
+            },
+            "2": {
+              "url": "chunks/ATRIUM_6_0_lod2.bin",
+              "points": 69720,
+              "bytes": 836640
+            },
+            "3": {
+              "url": "chunks/ATRIUM_6_0_lod3.bin",
+              "points": 114252,
+              "bytes": 1371024
+            }
+          }
+        },
+        {
+          "chunkId": "ATRIUM_6_1",
+          "center": [
+            17.0,
+            -4.0,
+            -1.5
+          ],
+          "bbox": {
+            "min": [
+              15.0,
+              -6.0,
+              -4.681104
+            ],
+            "max": [
+              19.0,
+              -2.0,
+              1.681104
+            ]
+          },
+          "lods": {
+            "0": {
+              "url": "chunks/ATRIUM_6_1_lod0.bin",
+              "points": 1329,
+              "bytes": 15948
+            },
+            "1": {
+              "url": "chunks/ATRIUM_6_1_lod1.bin",
+              "points": 8839,
+              "bytes": 106068
+            },
+            "2": {
+              "url": "chunks/ATRIUM_6_1_lod2.bin",
+              "points": 38832,
+              "bytes": 465984
+            },
+            "3": {
+              "url": "chunks/ATRIUM_6_1_lod3.bin",
+              "points": 78430,
+              "bytes": 941160
+            }
+          }
+        },
+        {
+          "chunkId": "ATRIUM_6_2",
+          "center": [
+            17.0,
+            0.0,
+            -1.5
+          ],
+          "bbox": {
+            "min": [
+              15.0,
+              -2.0,
+              -4.681104
+            ],
+            "max": [
+              19.0,
+              2.0,
+              1.681104
+            ]
+          },
+          "lods": {
+            "0": {
+              "url": "chunks/ATRIUM_6_2_lod0.bin",
+              "points": 406,
+              "bytes": 4872
+            },
+            "1": {
+              "url": "chunks/ATRIUM_6_2_lod1.bin",
+              "points": 2148,
+              "bytes": 25776
+            },
+            "2": {
+              "url": "chunks/ATRIUM_6_2_lod2.bin",
+              "points": 6567,
+              "bytes": 78804
+            },
+            "3": {
+              "url": "chunks/ATRIUM_6_2_lod3.bin",
+              "points": 9353,
+              "bytes": 112236
+            }
+          }
+        },
+        {
+          "chunkId": "ATRIUM_6_3",
+          "center": [
+            17.0,
+            4.0,
+            -1.5
+          ],
+          "bbox": {
+            "min": [
+              15.0,
+              2.0,
+              -4.681104
+            ],
+            "max": [
+              19.0,
+              6.0,
+              1.681104
+            ]
+          },
+          "lods": {
+            "0": {
+              "url": "chunks/ATRIUM_6_3_lod0.bin",
+              "points": 200,
+              "bytes": 2400
+            },
+            "1": {
+              "url": "chunks/ATRIUM_6_3_lod1.bin",
+              "points": 1064,
+              "bytes": 12768
+            },
+            "2": {
+              "url": "chunks/ATRIUM_6_3_lod2.bin",
+              "points": 1986,
+              "bytes": 23832
+            },
+            "3": {
+              "url": "chunks/ATRIUM_6_3_lod3.bin",
+              "points": 2122,
+              "bytes": 25464
+            }
+          }
+        },
+        {
+          "chunkId": "ATRIUM_7_0",
+          "center": [
+            21.0,
+            -8.0,
+            -1.5
+          ],
+          "bbox": {
+            "min": [
+              19.0,
+              -10.0,
+              -4.681104
+            ],
+            "max": [
+              23.0,
+              -6.0,
+              1.681104
+            ]
+          },
+          "lods": {
+            "0": {
+              "url": "chunks/ATRIUM_7_0_lod0.bin",
+              "points": 1716,
+              "bytes": 20592
+            },
+            "1": {
+              "url": "chunks/ATRIUM_7_0_lod1.bin",
+              "points": 14602,
+              "bytes": 175224
+            },
+            "2": {
+              "url": "chunks/ATRIUM_7_0_lod2.bin",
+              "points": 93130,
+              "bytes": 1117560
+            },
+            "3": {
+              "url": "chunks/ATRIUM_7_0_lod3.bin",
+              "points": 184564,
+              "bytes": 2214768
+            }
+          }
+        },
+        {
+          "chunkId": "ATRIUM_7_1",
+          "center": [
+            21.0,
+            -4.0,
+            -1.5
+          ],
+          "bbox": {
+            "min": [
+              19.0,
+              -6.0,
+              -4.681104
+            ],
+            "max": [
+              23.0,
+              -2.0,
+              1.681104
+            ]
+          },
+          "lods": {
+            "0": {
+              "url": "chunks/ATRIUM_7_1_lod0.bin",
+              "points": 1230,
+              "bytes": 14760
+            },
+            "1": {
+              "url": "chunks/ATRIUM_7_1_lod1.bin",
+              "points": 10984,
+              "bytes": 131808
+            },
+            "2": {
+              "url": "chunks/ATRIUM_7_1_lod2.bin",
+              "points": 80827,
+              "bytes": 969924
+            },
+            "3": {
+              "url": "chunks/ATRIUM_7_1_lod3.bin",
+              "points": 171501,
+              "bytes": 2058012
+            }
+          }
+        },
+        {
+          "chunkId": "ATRIUM_7_2",
+          "center": [
+            21.0,
+            0.0,
+            -1.5
+          ],
+          "bbox": {
+            "min": [
+              19.0,
+              -2.0,
+              -4.681104
+            ],
+            "max": [
+              23.0,
+              2.0,
+              1.681104
+            ]
+          },
+          "lods": {
+            "0": {
+              "url": "chunks/ATRIUM_7_2_lod0.bin",
+              "points": 421,
+              "bytes": 5052
+            },
+            "1": {
+              "url": "chunks/ATRIUM_7_2_lod1.bin",
+              "points": 2255,
+              "bytes": 27060
+            },
+            "2": {
+              "url": "chunks/ATRIUM_7_2_lod2.bin",
+              "points": 12401,
+              "bytes": 148812
+            },
+            "3": {
+              "url": "chunks/ATRIUM_7_2_lod3.bin",
+              "points": 24854,
+              "bytes": 298248
+            }
+          }
+        },
+        {
+          "chunkId": "ATRIUM_7_3",
+          "center": [
+            21.0,
+            4.0,
+            -1.5
+          ],
+          "bbox": {
+            "min": [
+              19.0,
+              2.0,
+              -4.681104
+            ],
+            "max": [
+              23.0,
+              6.0,
+              1.681104
+            ]
+          },
+          "lods": {
+            "0": {
+              "url": "chunks/ATRIUM_7_3_lod0.bin",
+              "points": 14,
+              "bytes": 168
+            },
+            "1": {
+              "url": "chunks/ATRIUM_7_3_lod1.bin",
+              "points": 23,
+              "bytes": 276
+            },
+            "2": {
+              "url": "chunks/ATRIUM_7_3_lod2.bin",
+              "points": 24,
+              "bytes": 288
+            },
+            "3": {
+              "url": "chunks/ATRIUM_7_3_lod3.bin",
+              "points": 24,
+              "bytes": 288
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
