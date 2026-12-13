@@ -2,7 +2,7 @@
   "schema": "muse-artworks",
   "version": 2,
   "semester": "115-1",
-  "updatedAt": "2026-12-13T16:03:00",
+  "updatedAt": "2026-12-13T17:56:12",
   "imgDir": "img",
   "galleryDir": "gallery",
   "imgSize": [
@@ -10,7 +10,7 @@
     1080
   ],
   "imgFit": "contain",
-  "count": 5,
+  "count": 6,
   "artworks": [
     {
       "studentId": "412366071",
@@ -88,8 +88,8 @@
       },
       "site": {
         "name": {
-          "zh": "",
-          "en": ""
+          "zh": "地球軌道太空站",
+          "en": "Earth Orbit Space Station"
         },
         "lat": null,
         "lng": null
@@ -276,8 +276,8 @@
       },
       "site": {
         "name": {
-          "zh": "",
-          "en": ""
+          "zh": "建築系館",
+          "en": "Architecture Building"
         },
         "lat": null,
         "lng": null
@@ -360,8 +360,8 @@
       },
       "site": {
         "name": {
-          "zh": "",
-          "en": ""
+          "zh": "淡水滬尾小漁港",
+          "en": "Tamsui Hwufei Small Fishing Port"
         },
         "lat": 25.1728,
         "lng": 121.43552
@@ -478,7 +478,7 @@
       },
       "site": {
         "name": {
-          "zh": "淡水",
+          "zh": "建築系館",
           "en": "Tamsui"
         },
         "lat": null,
@@ -659,13 +659,97 @@
       },
       "site": {
         "name": {
-          "zh": "建築系館中庭",
+          "zh": "建築系館",
           "en": "architecture department atrium"
         },
         "lat": null,
         "lng": null
       },
       "img": "115-1-蕭吉甫-陳詩穎.png",
+      "gallery": [],
+      "url": ""
+    },
+    {
+      "studentId": "412360058",
+      "displayName": {
+        "zh": "賈思皖",
+        "en": "Chia, Si-Wan"
+      },
+      "nationality": {
+        "zh": "中華民國",
+        "en": "Republic of China (Taiwan)"
+      },
+      "tag": {
+        "zh": [
+          "規訓",
+          "校園",
+          "年代",
+          "服從",
+          "互動遊戲"
+        ],
+        "en": [
+          "Discipline",
+          "Campus",
+          "Eras",
+          "Obedience",
+          "Interactive Game"
+        ]
+      },
+      "artwork": {
+        "title": {
+          "zh": "規範變遷",
+          "en": "Shifting Norms"
+        },
+        "description": {
+          "zh": "以傅柯《規訓與懲罰》為核心，透過遊戲模擬台灣教室四個年代（日治、戒嚴、解嚴後、現代）的學生日常。玩家經歷起立敬禮、打盹、突擊檢查等任務，觀察規則與懲罰如何隨時代改變，遊戲不評斷對錯，只記錄玩家的回應方式。",
+          "en": "Rooted in Foucault's Discipline and Punish, this project simulates a school day across four eras of Taiwanese classrooms through gameplay. Players experience tasks like bowing, dozing, and surprise inspections to observe how rules and punishments evolve over time, with the game recording responses without judgment."
+        },
+        "semester": "115-1",
+        "advisor": {
+          "zh": "蕭吉甫",
+          "en": "Hsiao, Chi-Fu"
+        },
+        "studio": {
+          "zh": "智慧資訊建築工作室",
+          "en": "Intelligence Information Architecture Studio"
+        },
+        "progressPercent": 60,
+        "status": "in-progress"
+      },
+      "placement": {
+        "mode": "virtual",
+        "floor": "",
+        "chunkId": null,
+        "pointCloud": "",
+        "pointCloudName": {
+          "zh": "",
+          "en": ""
+        },
+        "blockId": "",
+        "block": {
+          "zh": "",
+          "en": ""
+        },
+        "blockIds": [],
+        "blocks": {
+          "zh": [],
+          "en": []
+        },
+        "zones": [],
+        "chunkIds": [],
+        "cells": {},
+        "cellsPerSide": 4,
+        "custom": false
+      },
+      "site": {
+        "name": {
+          "zh": "非實體空間",
+          "en": "Non-Physical Space"
+        },
+        "lat": null,
+        "lng": null
+      },
+      "img": "115-1-蕭吉甫-賈思皖.png",
       "gallery": [],
       "url": ""
     }
