@@ -1,0 +1,673 @@
+{
+  "schema": "muse-artworks",
+  "version": 2,
+  "semester": "115-1",
+  "updatedAt": "2026-12-13T16:03:00",
+  "imgDir": "img",
+  "galleryDir": "gallery",
+  "imgSize": [
+    1920,
+    1080
+  ],
+  "imgFit": "contain",
+  "count": 5,
+  "artworks": [
+    {
+      "studentId": "412366071",
+      "displayName": {
+        "zh": "周桂濤",
+        "en": "Chow, Kwai-To"
+      },
+      "nationality": {
+        "zh": "中華民國",
+        "en": "Republic of China (Taiwan)"
+      },
+      "tag": {
+        "zh": [
+          "賽博龐克",
+          "太空都市",
+          "貧富差距",
+          "微重力建築",
+          "第一人稱敘事",
+          "社會階級"
+        ],
+        "en": [
+          "Cyberpunk",
+          "Space City",
+          "Wealth Inequality",
+          "Microgravity Architecture",
+          "First-Person Narrative",
+          "Social Hierarchy"
+        ]
+      },
+      "artwork": {
+        "title": {
+          "zh": "失重的底層",
+          "en": "Weightless Underclass"
+        },
+        "description": {
+          "zh": "本設計設定於賽博龐克風格的太空殖民地，探討重力、氧氣與日照成為特權時，底層階級如何透過寄生城市基礎設施演化出微重力建築聚落。採用第一人稱遊戲引擎作為敘事載體，讓觀者代入底層維修工視角體驗空間壓迫感與階級差異。",
+          "en": "Set in a cyberpunk space colony modeled after the Stanford Torus, this design explores how the underclass evolves into a microgravity architectural settlement by parasitizing urban infrastructure when gravity, oxygen, and sunlight become monopolized privileges. Using a first-person game engine as the narrative medium, the project immerses the audience in the viewpoint of an underclass maintenance worker to experience spatial oppression and class disparity."
+        },
+        "semester": "115-1",
+        "advisor": {
+          "zh": "蕭吉甫",
+          "en": "Hsiao, Chi-Fu"
+        },
+        "studio": {
+          "zh": "智慧資訊建築工作室",
+          "en": "Smart Information Architecture Studio"
+        },
+        "progressPercent": 60,
+        "status": "in-progress"
+      },
+      "placement": {
+        "mode": "virtual",
+        "floor": "",
+        "chunkId": null,
+        "pointCloud": "",
+        "pointCloudName": {
+          "zh": "",
+          "en": ""
+        },
+        "blockId": "",
+        "block": {
+          "zh": "",
+          "en": ""
+        },
+        "blockIds": [],
+        "blocks": {
+          "zh": [],
+          "en": []
+        },
+        "zones": [],
+        "chunkIds": [],
+        "cells": {},
+        "cellsPerSide": 4,
+        "custom": false
+      },
+      "site": {
+        "name": {
+          "zh": "",
+          "en": ""
+        },
+        "lat": null,
+        "lng": null
+      },
+      "img": "115-1-蕭吉甫-周桂濤.png",
+      "gallery": [],
+      "url": ""
+    },
+    {
+      "studentId": "410540768",
+      "displayName": {
+        "zh": "江庭毅",
+        "en": "Chiang, Ting-Yi"
+      },
+      "nationality": {
+        "zh": "中華民國",
+        "en": "Republic of China (Taiwan)"
+      },
+      "tag": {
+        "zh": [
+          "行動遊戲",
+          "虛實整合",
+          "互動設計",
+          "遊戲建構",
+          "介面設計"
+        ],
+        "en": [
+          "Mobile Game",
+          "Virtual-Reality Integration",
+          "Interaction Design",
+          "Game Construction",
+          "Interface Design"
+        ]
+      },
+      "artwork": {
+        "title": {
+          "zh": "基於行動終端介面的虛實互涉交戰遊戲之建構",
+          "en": "Construction of a Virtual-Reality Interactive Combat Game Based on Mobile Terminal Interface"
+        },
+        "description": {
+          "zh": "本作品探討如何透過行動裝置介面，建構結合虛擬與現實元素的互動式交戰遊戲體驗。",
+          "en": "This project explores the construction of an interactive combat game experience that integrates virtual and real-world elements through a mobile device interface."
+        },
+        "semester": "115-1",
+        "advisor": {
+          "zh": "蕭吉甫",
+          "en": "Hsiao, Chi-Fu"
+        },
+        "studio": {
+          "zh": "智慧資訊建築工作室",
+          "en": "Smart Information Architecture Studio"
+        },
+        "progressPercent": 60,
+        "status": "in-progress"
+      },
+      "placement": {
+        "mode": "department-building",
+        "floor": "2F",
+        "chunkId": "L2_2_10",
+        "pointCloud": "tiles_atrium",
+        "pointCloudName": {
+          "zh": "Department_Building",
+          "en": "Department_Building"
+        },
+        "blockId": "B01",
+        "block": {
+          "zh": "二樓中庭",
+          "en": "2F Atrium"
+        },
+        "blockIds": [
+          "B01",
+          "B02"
+        ],
+        "blocks": {
+          "zh": [
+            "二樓中庭",
+            "二樓圖書館側"
+          ],
+          "en": [
+            "2F Atrium",
+            "2F Library Side"
+          ]
+        },
+        "zones": [
+          "LEVEL2"
+        ],
+        "chunkIds": [
+          "L2_2_10",
+          "L2_2_11",
+          "L2_3_10",
+          "L2_3_11",
+          "L2_4_10",
+          "L2_4_11",
+          "L2_5_10",
+          "L2_5_11",
+          "L2_5_12",
+          "L2_6_10",
+          "L2_6_11",
+          "L2_6_12"
+        ],
+        "cells": {
+          "L2_2_10": [
+            1,
+            2,
+            3,
+            5,
+            6,
+            7,
+            9,
+            10,
+            11,
+            13,
+            14,
+            15
+          ],
+          "L2_2_11": [
+            1,
+            2,
+            3,
+            5,
+            6,
+            7
+          ],
+          "L2_3_11": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "L2_4_11": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "L2_5_11": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            10,
+            11,
+            14,
+            15
+          ],
+          "L2_5_12": [
+            2,
+            3,
+            6,
+            7,
+            10,
+            11,
+            14,
+            15
+          ]
+        },
+        "cellsPerSide": 4,
+        "custom": true,
+        "gridOrigins": {
+          "LEVEL2": [
+            -13.1,
+            -46.9
+          ]
+        },
+        "zoneInfo": {
+          "LEVEL2": {
+            "baseZ": -4.2,
+            "prefix": "L2",
+            "floor": 2
+          }
+        }
+      },
+      "site": {
+        "name": {
+          "zh": "",
+          "en": ""
+        },
+        "lat": null,
+        "lng": null
+      },
+      "img": "115-1-蕭吉甫-江庭毅.png",
+      "gallery": [],
+      "url": ""
+    },
+    {
+      "studentId": "412360033",
+      "displayName": {
+        "zh": "翁瑋祥",
+        "en": "Weng, Wei-Hsiang"
+      },
+      "nationality": {
+        "zh": "中華民國",
+        "en": "Republic of China (Taiwan)"
+      },
+      "tag": {
+        "zh": [
+          "數位",
+          "攝影",
+          "資料轉換",
+          "觀看",
+          "資訊觀察"
+        ],
+        "en": [
+          "Digital",
+          "Photography",
+          "Data Translation",
+          "Observation",
+          "Information Observation"
+        ]
+      },
+      "artwork": {
+        "title": {
+          "zh": "資訊觀察技術的聚焦策略",
+          "en": "Focusing Strategies for Information Observation Technology"
+        },
+        "description": {
+          "zh": "本設計以「觀看」為核心，探討攝影如何透過取景、對焦與排除來重新組織我們所看見的事物。設計將習以為常的觀看行為轉譯並重新呈現，讓觀看者反思影像如何引導視線，以及什麼被看見、什麼被忽略。",
+          "en": "Centered on the concept of 'seeing,' this design examines how photography reorganizes perception through framing, focusing, and exclusion. It translates habitual ways of looking to prompt viewers to reflect on how images direct our gaze and what is perceived or overlooked."
+        },
+        "semester": "115-1",
+        "advisor": {
+          "zh": "蕭吉甫",
+          "en": "Hsiao, Chi-Fu"
+        },
+        "studio": {
+          "zh": "智慧資訊建築工作室",
+          "en": "Smart Information Architecture Studio"
+        },
+        "progressPercent": 60,
+        "status": "in-progress"
+      },
+      "placement": {
+        "mode": "geo",
+        "floor": "",
+        "chunkId": null,
+        "pointCloud": "",
+        "pointCloudName": {
+          "zh": "",
+          "en": ""
+        },
+        "blockId": "",
+        "block": {
+          "zh": "",
+          "en": ""
+        },
+        "blockIds": [],
+        "blocks": {
+          "zh": [],
+          "en": []
+        },
+        "zones": [],
+        "chunkIds": [],
+        "cells": {},
+        "cellsPerSide": 4,
+        "custom": false
+      },
+      "site": {
+        "name": {
+          "zh": "",
+          "en": ""
+        },
+        "lat": 25.1728,
+        "lng": 121.43552
+      },
+      "img": "115-1-蕭吉甫-翁瑋祥.png",
+      "gallery": [],
+      "url": ""
+    },
+    {
+      "studentId": "411360059",
+      "displayName": {
+        "zh": "陳子曦",
+        "en": "Chen, Tzu-Hsi"
+      },
+      "nationality": {
+        "zh": "中華民國",
+        "en": "Republic of China (Taiwan)"
+      },
+      "tag": {
+        "zh": [
+          "生物電訊號",
+          "仿生構造",
+          "含羞草",
+          "氣動互動系統",
+          "互動庇護所",
+          "植物智慧"
+        ],
+        "en": [
+          "Bioelectric Signal",
+          "Bionic Structure",
+          "Mimosa Pudica",
+          "Pneumatic Interactive System",
+          "Interactive Shelter",
+          "Plant Intelligence"
+        ]
+      },
+      "artwork": {
+        "title": {
+          "zh": "植物智慧 ‧ 葉枕轉譯 ‧ 氣動互動庇護所",
+          "en": "Plant Intelligence ‧ Pulvinus Translation ‧ Pneumatic Interactive Shelter"
+        },
+        "description": {
+          "zh": "本設計以含羞草為靈感，擷取其物理觸碰、過溫與日夜光照的生物電訊號，將葉枕膨壓機制轉譯為波紋摺疊的氣動矽膠構造與氣囊系統。透過 Arduino 與生物電放大器即時監測訊號，當達到閾值時自動驅動氣動系統，執行遮陽降溫、防風與日夜休眠，建構植物、裝置與環境的三向共生迴圈。",
+          "en": "Inspired by the Mimosa pudica, this design captures its bioelectric signals from touch, heat, and light, translating the pulvinus turgor mechanism into corrugated pneumatic silicone structures. Using Arduino and a bioelectric amplifier, the system monitors signals in real time and automatically drives pneumatic actuators to provide shading, cooling, wind protection, and diurnal sleep, creating a tri-directional symbiotic loop between the plant, device, and environment."
+        },
+        "semester": "115-1",
+        "advisor": {
+          "zh": "蕭吉甫",
+          "en": "Hsiao, Chi-Fu"
+        },
+        "studio": {
+          "zh": "智慧資訊建築工作室",
+          "en": "Smart Information Architecture Studio"
+        },
+        "progressPercent": 60,
+        "status": "in-progress"
+      },
+      "placement": {
+        "mode": "department-building",
+        "floor": "3F",
+        "chunkId": "L3_4_10",
+        "pointCloud": "tiles_atrium",
+        "pointCloudName": {
+          "zh": "Department_Building",
+          "en": "Department_Building"
+        },
+        "blockId": "B04",
+        "block": {
+          "zh": "三樓中庭挑空",
+          "en": "3F Atrium Void"
+        },
+        "blockIds": [
+          "B04"
+        ],
+        "blocks": {
+          "zh": [
+            "三樓中庭挑空"
+          ],
+          "en": [
+            "3F Atrium Void"
+          ]
+        },
+        "zones": [
+          "LEVEL3"
+        ],
+        "chunkIds": [
+          "L3_4_10"
+        ],
+        "cells": {
+          "L3_4_10": [
+            2,
+            3,
+            6,
+            7,
+            10,
+            11
+          ]
+        },
+        "cellsPerSide": 4,
+        "custom": true,
+        "gridOrigins": {
+          "LEVEL3": [
+            -13.1,
+            -46.9
+          ]
+        },
+        "zoneInfo": {
+          "LEVEL3": {
+            "baseZ": 0.0,
+            "prefix": "L3",
+            "floor": 3
+          }
+        }
+      },
+      "site": {
+        "name": {
+          "zh": "淡水",
+          "en": "Tamsui"
+        },
+        "lat": null,
+        "lng": null
+      },
+      "img": "115-1-蕭吉甫-陳子曦.png",
+      "gallery": [],
+      "url": ""
+    },
+    {
+      "studentId": "412366584",
+      "displayName": {
+        "zh": "陳詩穎",
+        "en": "Chen, Shih-Ying"
+      },
+      "nationality": {
+        "zh": "中華民國",
+        "en": "Republic of China (Taiwan)"
+      },
+      "tag": {
+        "zh": [
+          "印象派",
+          "資訊轉譯",
+          "互動設計",
+          "空間感知",
+          "數位演算",
+          "虛實整合"
+        ],
+        "en": [
+          "Impressionism",
+          "Information Translation",
+          "Interaction Design",
+          "Spatial Perception",
+          "Digital Computation",
+          "Physical-Digital Integration"
+        ]
+      },
+      "artwork": {
+        "title": {
+          "zh": "印象境象",
+          "en": "Impressionistic Realms"
+        },
+        "description": {
+          "zh": "本研究將印象派繪畫的筆觸、色彩、密度與光影等視覺特徵轉化為數位演算參數，建立資訊時代下的印象派轉譯方法。以建築系館中庭為實驗場域，結合環境變化與人的活動行為觸發不同的視覺演算模式，透過互動技術與虛實整合媒介創造可參與、可變化的空間體驗。",
+          "en": "This research translates Impressionist visual characteristics, including brushstrokes, color, density, and light and shadow, into computational parameters to develop a digital translation method. Using the architecture department atrium as a provisional site, it explores how environmental changes and human activities can trigger different visual expressions through interactive technologies and physical-digital integration."
+        },
+        "semester": "115-1",
+        "advisor": {
+          "zh": "蕭吉甫",
+          "en": "Hsiao, Chi-Fu"
+        },
+        "studio": {
+          "zh": "智慧資訊建築工作室",
+          "en": "Smart Information Architecture Studio"
+        },
+        "progressPercent": 60,
+        "status": "in-progress"
+      },
+      "placement": {
+        "mode": "department-building",
+        "floor": "2F",
+        "chunkId": "L2_2_10",
+        "pointCloud": "tiles_atrium",
+        "pointCloudName": {
+          "zh": "Department_Building",
+          "en": "Department_Building"
+        },
+        "blockId": "B01",
+        "block": {
+          "zh": "二樓中庭",
+          "en": "2F Atrium"
+        },
+        "blockIds": [
+          "B01"
+        ],
+        "blocks": {
+          "zh": [
+            "二樓中庭"
+          ],
+          "en": [
+            "2F Atrium"
+          ]
+        },
+        "zones": [
+          "LEVEL2"
+        ],
+        "chunkIds": [
+          "L2_2_10",
+          "L2_2_11",
+          "L2_3_10",
+          "L2_3_11",
+          "L2_4_10",
+          "L2_4_11",
+          "L2_5_10",
+          "L2_5_11"
+        ],
+        "cells": {
+          "L2_2_10": [
+            1,
+            2,
+            3,
+            5,
+            6,
+            7,
+            9,
+            10,
+            11,
+            13,
+            14,
+            15
+          ],
+          "L2_2_11": [
+            1,
+            2,
+            3,
+            5,
+            6,
+            7
+          ],
+          "L2_3_11": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "L2_4_11": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "L2_5_10": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10,
+            12,
+            13,
+            14
+          ],
+          "L2_5_11": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6
+          ]
+        },
+        "cellsPerSide": 4,
+        "custom": true,
+        "gridOrigins": {
+          "LEVEL2": [
+            -13.1,
+            -46.9
+          ]
+        },
+        "zoneInfo": {
+          "LEVEL2": {
+            "baseZ": -4.2,
+            "prefix": "L2",
+            "floor": 2
+          }
+        }
+      },
+      "site": {
+        "name": {
+          "zh": "建築系館中庭",
+          "en": "architecture department atrium"
+        },
+        "lat": null,
+        "lng": null
+      },
+      "img": "115-1-蕭吉甫-陳詩穎.png",
+      "gallery": [],
+      "url": ""
+    }
+  ]
+}
