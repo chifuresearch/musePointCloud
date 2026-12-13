@@ -1,0 +1,564 @@
+{
+  "schemaVersion": "1.0.0",
+  "meta": {
+    "id": "115-1-iia-studio-review",
+    "semester": "115-1",
+    "studio": "智慧資訊建築工作室 (IIA Studio)",
+    "studioEn": "Intelligent Information Architecture Studio (IIA Studio)",
+    "advisor": "蕭吉甫",
+    "advisorEn": "Hsiao, Chi-Fu",
+    "title": "115-1 設計課分組方法與作品檢閱",
+    "titleEn": "115-1 Design Course Grouping Methods and Work Review",
+    "defaultTween": {
+      "durationMs": 1250,
+      "easing": "easeInOutCubic",
+      "typewriterCharMs": 22,
+      "fastForwardMultiplier": 6.0
+    },
+    "artworksFile": "artworks-115-1.json",
+    "updatedAt": "2026-12-13T21:27:14",
+    "generator": "pyPCB present 1.1"
+  },
+  "groups": {
+    "G1": {
+      "code": "GROUP 01",
+      "title": "第一組：基於資訊轉譯的設計方法",
+      "titleEn": "Group 1: Information Translation-Based Design Method",
+      "methodSteps": [
+        "對特定技術進行觀察",
+        "解析技術的資訊構成",
+        "轉譯再現為互動空間行為"
+      ],
+      "methodText": "對特定技術進行觀察 > 解析技術的資訊構成 > 轉譯再現為互動空間行為",
+      "methodStepsEn": [
+        "Observe Specific Technology",
+        "Analyze Information Composition",
+        "Translate into Interactive Spatial Behavior"
+      ],
+      "methodTextEn": "Observe Specific Technology > Analyze Information Composition > Translate into Interactive Spatial Behavior",
+      "accentColor": "#38bdf8"
+    },
+    "G2": {
+      "code": "GROUP 02",
+      "title": "第二組：基於單元對象的設計方法",
+      "titleEn": "Group 2: Unit Object-Based Design Method",
+      "methodSteps": [
+        "檢閱單元特徵",
+        "進行數位技術採樣",
+        "組織訊號發展模式"
+      ],
+      "methodText": "檢閱單元特徵 > 進行數位技術採樣 > 組織訊號發展模式",
+      "methodStepsEn": [
+        "Review Unit Characteristics",
+        "Conduct Digital Technology Sampling",
+        "Organize Signal Development Patterns"
+      ],
+      "methodTextEn": "Review Unit Characteristics > Conduct Digital Technology Sampling > Organize Signal Development Patterns",
+      "accentColor": "#22d3ee"
+    },
+    "G3": {
+      "code": "GROUP 03",
+      "title": "第三組：基於互動/行為模式的設計方法",
+      "titleEn": "Group 3: Interaction/Behavior Pattern-Based Design Method",
+      "methodSteps": [
+        "基於對涵構中特定概念的理解",
+        "定義階層性光譜轉譯為權重",
+        "在空間與敘事上組織部署"
+      ],
+      "methodText": "基於對涵構中特定概念的理解 > 定義階層性光譜轉譯為權重 > 在空間與敘事上組織部署",
+      "methodStepsEn": [
+        "Based on understanding specific concepts in the framework",
+        "Define hierarchical spectrum translated into weights",
+        "Organize and deploy in space and narrative"
+      ],
+      "methodTextEn": "Based on understanding specific concepts in the framework > Define hierarchical spectrum translated into weights > Organize and deploy in space and narrative",
+      "accentColor": "#ff8c24"
+    }
+  },
+  "steps": [
+    {
+      "stepId": "1",
+      "type": "group_title",
+      "groupId": "G1",
+      "banner": {
+        "showTitle": true,
+        "showMethod": false,
+        "typewriterTarget": "title",
+        "persist": true
+      },
+      "action": {
+        "spaceMode": "building_exterior",
+        "cameraTween": {
+          "azimuthDeg": 35,
+          "elevationDeg": 28,
+          "durationMs": 1300
+        },
+        "shaderMode": 0,
+        "triggerShockwave": {
+          "enabled": true,
+          "origin": "building_center"
+        },
+        "uiState": {
+          "leftPanel": "collapsed",
+          "rightPanel": "list_highlight_group",
+          "projectModal": "closed"
+        }
+      },
+      "overrides": []
+    },
+    {
+      "stepId": "1.5",
+      "type": "group_method",
+      "groupId": "G1",
+      "banner": {
+        "showTitle": true,
+        "showMethod": true,
+        "typewriterTarget": "method",
+        "persist": true
+      },
+      "action": {
+        "spaceMode": "building_exterior",
+        "cameraTween": {
+          "azimuthDeg": 58,
+          "elevationDeg": 22,
+          "durationMs": 1000
+        },
+        "highlightGroupMembers": [
+          "陳詩穎",
+          "陳詩潁",
+          "翁瑋祥",
+          "翁偉祥"
+        ],
+        "uiState": {
+          "leftPanel": "collapsed",
+          "rightPanel": "list_highlight_group",
+          "projectModal": "closed"
+        }
+      },
+      "overrides": [
+        "az"
+      ]
+    },
+    {
+      "stepId": "2",
+      "type": "student_project",
+      "groupId": "G1",
+      "banner": {
+        "showTitle": true,
+        "showMethod": true,
+        "typewriterTarget": "none",
+        "persist": true,
+        "subBadge": "1 / 2"
+      },
+      "targetQuery": {
+        "studentId": "412366584",
+        "authorAliases": [
+          "陳詩穎",
+          "陳詩潁"
+        ],
+        "titleKeywords": [
+          "印象派",
+          "空間深度",
+          "認知再現"
+        ]
+      },
+      "displayOverride": {
+        "author": "陳詩穎",
+        "title": "基於印象派技法的空間深度認知再現方法",
+        "authorEn": "Chen, Shih-Ying",
+        "titleEn": "Spatial Depth Cognition Reproduction Method Based on Impressionist Techniques"
+      },
+      "action": {
+        "spaceMode": "building_interior",
+        "floorHint": 2,
+        "cameraTween": {
+          "focusTarget": "project_optimal_view",
+          "durationMs": 1400
+        },
+        "triggerShockwave": {
+          "enabled": true,
+          "origin": "project_center"
+        },
+        "uiState": {
+          "leftPanel": "collapsed",
+          "rightPanel": "project_detail",
+          "drawLeaderLine": true
+        }
+      },
+      "overrides": [
+        "displayTitle"
+      ]
+    },
+    {
+      "stepId": "3",
+      "type": "student_project",
+      "groupId": "G1",
+      "banner": {
+        "showTitle": true,
+        "showMethod": true,
+        "typewriterTarget": "none",
+        "persist": true,
+        "subBadge": "2 / 2"
+      },
+      "targetQuery": {
+        "studentId": "412360033",
+        "authorAliases": [
+          "翁瑋祥",
+          "翁偉祥"
+        ],
+        "titleKeywords": [
+          "聚焦策略",
+          "觀察技術"
+        ]
+      },
+      "displayOverride": {
+        "author": "翁瑋祥",
+        "title": "基於主體觀察技術的環境聚焦策略",
+        "authorEn": "Weng, Wei-Hsiang",
+        "titleEn": "Environmental Focus Strategy Based on Subject Observation Technology"
+      },
+      "action": {
+        "spaceMode": "globe",
+        "globeTween": {
+          "lat": 25.1728,
+          "lng": 121.43552,
+          "durationMs": 1200
+        },
+        "triggerShockwave": {
+          "enabled": true,
+          "origin": "globe_pin"
+        },
+        "uiState": {
+          "leftPanel": "globe",
+          "rightPanel": "project_detail",
+          "drawLeaderLine": true
+        }
+      },
+      "overrides": [
+        "displayTitle"
+      ]
+    },
+    {
+      "stepId": "4",
+      "type": "group_title",
+      "groupId": "G2",
+      "banner": {
+        "showTitle": true,
+        "showMethod": false,
+        "typewriterTarget": "title",
+        "persist": true
+      },
+      "action": {
+        "spaceMode": "building_exterior",
+        "cameraTween": {
+          "azimuthDeg": 135,
+          "elevationDeg": 30,
+          "durationMs": 1300
+        },
+        "shaderMode": 0,
+        "triggerShockwave": {
+          "enabled": true,
+          "origin": "building_center"
+        },
+        "uiState": {
+          "leftPanel": "collapsed",
+          "rightPanel": "list_highlight_group",
+          "projectModal": "closed"
+        }
+      },
+      "overrides": []
+    },
+    {
+      "stepId": "4.5",
+      "type": "group_method",
+      "groupId": "G2",
+      "banner": {
+        "showTitle": true,
+        "showMethod": true,
+        "typewriterTarget": "method",
+        "persist": true
+      },
+      "action": {
+        "spaceMode": "building_exterior",
+        "cameraTween": {
+          "azimuthDeg": 160,
+          "elevationDeg": 24,
+          "durationMs": 1000
+        },
+        "highlightGroupMembers": [
+          "陳子曦",
+          "江庭毅",
+          "林庭毅"
+        ],
+        "uiState": {
+          "leftPanel": "collapsed",
+          "rightPanel": "list_highlight_group",
+          "projectModal": "closed"
+        }
+      },
+      "overrides": []
+    },
+    {
+      "stepId": "5",
+      "type": "student_project",
+      "groupId": "G2",
+      "banner": {
+        "showTitle": true,
+        "showMethod": true,
+        "typewriterTarget": "none",
+        "persist": true,
+        "subBadge": "1 / 2"
+      },
+      "targetQuery": {
+        "studentId": "411360059",
+        "authorAliases": [
+          "陳子曦"
+        ],
+        "titleKeywords": [
+          "含羞草",
+          "生物電訊號",
+          "植物智慧",
+          "葉枕"
+        ]
+      },
+      "displayOverride": {
+        "author": "陳子曦",
+        "title": "生物電訊號驅動的仿生構造實踐：以含羞草為例",
+        "authorEn": "Chen, Tzu-Hsi",
+        "titleEn": "Biomimetic Structure Practice Driven by Bioelectric Signals: Case Study of Mimosa Pudica"
+      },
+      "action": {
+        "spaceMode": "building_interior",
+        "floorHint": 3,
+        "cameraTween": {
+          "focusTarget": "project_optimal_view",
+          "durationMs": 1450
+        },
+        "triggerShockwave": {
+          "enabled": true,
+          "origin": "project_center"
+        },
+        "uiState": {
+          "leftPanel": "collapsed",
+          "rightPanel": "project_detail",
+          "drawLeaderLine": true
+        }
+      },
+      "overrides": [
+        "dur",
+        "displayTitle"
+      ]
+    },
+    {
+      "stepId": "6",
+      "type": "student_project",
+      "groupId": "G2",
+      "banner": {
+        "showTitle": true,
+        "showMethod": true,
+        "typewriterTarget": "none",
+        "persist": true,
+        "subBadge": "2 / 2"
+      },
+      "targetQuery": {
+        "studentId": "410540768",
+        "authorAliases": [
+          "江庭毅",
+          "林庭毅"
+        ],
+        "titleKeywords": [
+          "行動終端介面",
+          "虛實互涉",
+          "交戰遊戲"
+        ]
+      },
+      "displayOverride": {
+        "author": "江庭毅",
+        "title": "基於行動終端介面的虛實互涉交戰遊戲之建構",
+        "authorEn": "Chiang, Ting-Yi",
+        "titleEn": "Construction of a Virtual-Reality Interactive Combat Game Based on Mobile Terminal Interface"
+      },
+      "action": {
+        "spaceMode": "building_interior",
+        "floorHint": 2,
+        "cameraTween": {
+          "focusTarget": "project_optimal_view",
+          "durationMs": 1350
+        },
+        "triggerShockwave": {
+          "enabled": true,
+          "origin": "project_center"
+        },
+        "uiState": {
+          "leftPanel": "collapsed",
+          "rightPanel": "project_detail",
+          "drawLeaderLine": true
+        }
+      },
+      "overrides": [
+        "dur"
+      ]
+    },
+    {
+      "stepId": "7",
+      "type": "group_title",
+      "groupId": "G3",
+      "banner": {
+        "showTitle": true,
+        "showMethod": false,
+        "typewriterTarget": "title",
+        "persist": true
+      },
+      "action": {
+        "spaceMode": "building_exterior",
+        "cameraTween": {
+          "azimuthDeg": 240,
+          "elevationDeg": 32,
+          "durationMs": 1300
+        },
+        "shaderMode": 0,
+        "triggerShockwave": {
+          "enabled": true,
+          "origin": "building_center"
+        },
+        "uiState": {
+          "leftPanel": "collapsed",
+          "rightPanel": "list_highlight_group",
+          "projectModal": "closed"
+        }
+      },
+      "overrides": []
+    },
+    {
+      "stepId": "7.5",
+      "type": "group_method",
+      "groupId": "G3",
+      "banner": {
+        "showTitle": true,
+        "showMethod": true,
+        "typewriterTarget": "method",
+        "persist": true
+      },
+      "action": {
+        "spaceMode": "building_exterior",
+        "cameraTween": {
+          "azimuthDeg": 265,
+          "elevationDeg": 25,
+          "durationMs": 1000
+        },
+        "highlightGroupMembers": [
+          "周桂濤",
+          "賈思皖"
+        ],
+        "uiState": {
+          "leftPanel": "collapsed",
+          "rightPanel": "list_highlight_group",
+          "projectModal": "closed"
+        }
+      },
+      "overrides": [
+        "el"
+      ]
+    },
+    {
+      "stepId": "8",
+      "type": "student_project",
+      "groupId": "G3",
+      "banner": {
+        "showTitle": true,
+        "showMethod": true,
+        "typewriterTarget": "none",
+        "persist": true,
+        "subBadge": "1 / 2"
+      },
+      "targetQuery": {
+        "studentId": "412366071",
+        "authorAliases": [
+          "周桂濤"
+        ],
+        "titleKeywords": [
+          "無重力",
+          "失重",
+          "反烏托邦"
+        ]
+      },
+      "displayOverride": {
+        "author": "周桂濤",
+        "title": "反烏托邦的無重力生活圖景",
+        "authorEn": "Chow, Kwai-To",
+        "titleEn": "A Vision of Weightless Life in a Dystopia"
+      },
+      "action": {
+        "spaceMode": "non_physical",
+        "cameraTween": {
+          "azimuthDeg": 295,
+          "elevationDeg": 18,
+          "durationMs": 1200
+        },
+        "shaderMode": 3,
+        "triggerShockwave": {
+          "enabled": true,
+          "origin": "building_center"
+        },
+        "uiState": {
+          "leftPanel": "non_physical",
+          "rightPanel": "project_detail",
+          "drawLeaderLine": false
+        }
+      },
+      "overrides": [
+        "displayTitle"
+      ]
+    },
+    {
+      "stepId": "9",
+      "type": "student_project",
+      "groupId": "G3",
+      "banner": {
+        "showTitle": true,
+        "showMethod": true,
+        "typewriterTarget": "none",
+        "persist": true,
+        "subBadge": "2 / 2"
+      },
+      "targetQuery": {
+        "studentId": "412360058",
+        "authorAliases": [
+          "賈思皖"
+        ],
+        "titleKeywords": [
+          "互動敘事",
+          "規訓技術",
+          "教室空間"
+        ]
+      },
+      "displayOverride": {
+        "author": "賈思皖",
+        "title": "基於互動敘事體驗的規訓技術：以教室空間為例",
+        "authorEn": "Chia, Si-Wan",
+        "titleEn": "Disciplinary Techniques Based on Interactive Narrative Experience: A Case Study of Classroom Space"
+      },
+      "action": {
+        "spaceMode": "non_physical",
+        "cameraTween": {
+          "azimuthDeg": 313,
+          "elevationDeg": 18,
+          "durationMs": 1200
+        },
+        "shaderMode": 3,
+        "triggerShockwave": {
+          "enabled": true,
+          "origin": "building_center"
+        },
+        "uiState": {
+          "leftPanel": "non_physical",
+          "rightPanel": "project_detail",
+          "drawLeaderLine": false
+        }
+      },
+      "overrides": [
+        "displayTitle"
+      ]
+    }
+  ]
+}

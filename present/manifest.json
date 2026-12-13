@@ -1,0 +1,16 @@
+{
+  "schema": "muse-presentations",
+  "version": 1,
+  "updatedAt": "2026-12-13T21:27:14",
+  "presentations": [
+    {
+      "semester": "115-1",
+      "file": "present-115-1.json",
+      "id": "115-1-iia-studio-review",
+      "title": "115-1 設計課分組方法與作品檢閱",
+      "groups": 3,
+      "steps": 12,
+      "updatedAt": "2026-12-13T21:27:14"
+    }
+  ]
+}
