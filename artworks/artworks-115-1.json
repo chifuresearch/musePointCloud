@@ -2,7 +2,7 @@
   "schema": "muse-artworks",
   "version": 2,
   "semester": "115-1",
-  "updatedAt": "2026-12-13T22:30:34",
+  "updatedAt": "2026-12-14T09:44:22",
   "imgDir": "img",
   "galleryDir": "gallery",
   "imgSize": [
@@ -386,26 +386,24 @@
           "仿生構造",
           "含羞草",
           "氣動互動系統",
-          "互動庇護所",
-          "植物智慧"
+          "跨物種感知"
         ],
         "en": [
-          "Bioelectric Signal",
+          "Bioelectric Signals",
           "Bionic Structure",
           "Mimosa Pudica",
-          "Pneumatic Interactive System",
-          "Interactive Shelter",
-          "Plant Intelligence"
+          "Pneumatic Interaction System",
+          "Cross-Species Perception"
         ]
       },
       "artwork": {
         "title": {
-          "zh": "植物智慧 ‧ 葉枕轉譯 ‧ 氣動互動庇護所",
-          "en": "Plant Intelligence ‧ Pulvinus Translation ‧ Pneumatic Interactive Shelter"
+          "zh": "植物智慧 ‧ 葉枕轉譯 ‧ 氣動互動",
+          "en": "Plant Intelligence ‧ Pulvinus Translation ‧ Pneumatic Interaction"
         },
         "description": {
-          "zh": "本設計以含羞草為靈感，擷取其物理觸碰、過溫與日夜光照的生物電訊號，將葉枕膨壓機制轉譯為波紋摺疊的氣動矽膠構造與氣囊系統。透過 Arduino 與生物電放大器即時監測訊號，當達到閾值時自動驅動氣動系統，執行遮陽降溫、防風與日夜休眠，建構植物、裝置與環境的三向共生迴圈。",
-          "en": "Inspired by the Mimosa pudica, this design captures its bioelectric signals from touch, heat, and light, translating the pulvinus turgor mechanism into corrugated pneumatic silicone structures. Using Arduino and a bioelectric amplifier, the system monitors signals in real time and automatically drives pneumatic actuators to provide shading, cooling, wind protection, and diurnal sleep, creating a tri-directional symbiotic loop between the plant, device, and environment."
+          "zh": "本設計以含羞草為仿生對象，於樑上中庭構築結合植物電位訊號與氣動機構的互動構造。透過讀取植物電位基線與弱電刺激誘發的生理變化，轉化為充氣馬達與電磁閥的充洩氣節律，建立跨物種的空間感知與生命節律。",
+          "en": "Inspired by Mimosa pudica, this project realizes an interactive structure in an overhead atrium that integrates plant bioelectric signals with pneumatic mechanisms. By reading the plant's baseline electrical potential and physiological responses induced by weak electrical stimulation, the system translates these signals into inflation and deflation rhythms, establishing cross-species spatial perception and living rhythms."
         },
         "semester": "115-1",
         "advisor": {
